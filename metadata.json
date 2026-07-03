@@ -1,0 +1,6 @@
+{
+  "name": "Van Fee Tracker",
+  "description": "App for school van owners to track fee payments from parents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
